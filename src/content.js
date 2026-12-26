@@ -59,10 +59,9 @@ export const TOOLS = [
 ];
 
 export const STATS = [
-  { value: "5", label: "AI model evaluations" },
-  { value: "2", label: "internships" },
-  { value: "1", label: "research paper" },
-  { value: "9.26", label: "M.Tech CGPA" },
+  { value: "7+", label: "software projects" },
+  { value: "5+", label: "years in software" },
+  { value: "10+", label: "satisfied clients" },
 ];
 
 export const SERVICES = [

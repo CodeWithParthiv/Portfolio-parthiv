@@ -80,9 +80,9 @@ const Hero = () => {
             <a href="#projects" className="btn-dark">See my projects</a>
             <a href="#contact" className="btn-light">Hire me</a>
           </div>
-          <dl data-intro className="mt-10 grid max-w-[34rem] grid-cols-2 gap-y-6 sm:grid-cols-4">
+          <dl data-intro className="mt-10 grid max-w-[30rem] grid-cols-3">
             {STATS.map(({ value, label }) => (
-              <div key={label} className="flex flex-col-reverse justify-end border-l border-line pl-4 first:border-0 first:pl-0 max-sm:odd:border-0 max-sm:odd:pl-0">
+              <div key={label} className="flex flex-col-reverse justify-end border-l border-line pl-4 first:border-0 first:pl-0">
                 <dt className="text-sm leading-snug text-soft">{label}</dt>
                 <dd className="text-3xl font-semibold tracking-tight">{value}</dd>
               </div>
